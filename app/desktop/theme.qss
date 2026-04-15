@@ -1,0 +1,369 @@
+* {
+    color: $text_primary;
+    selection-background-color: $accent_soft;
+    selection-color: $text_primary;
+}
+
+QMainWindow,
+QWidget#AppRoot,
+QStackedWidget#ContentStack,
+QWidget[stackPage="true"],
+QWidget[pageViewport="true"] {
+    background-color: $window_background;
+}
+
+QStatusBar {
+    background: $surface_background;
+    color: $text_secondary;
+    border-top: 1px solid $border_subtle;
+    padding: 4px 10px;
+}
+
+QStatusBar::item {
+    border: none;
+}
+
+QFrame[card="true"] {
+    background-color: qlineargradient(
+        x1: 0,
+        y1: 0,
+        x2: 1,
+        y2: 1,
+        stop: 0 $card_background,
+        stop: 1 $card_background_muted
+    );
+    border: 1px solid $border;
+    border-radius: ${radius_lg}px;
+}
+
+QFrame[card="true"][cardTone="muted"] {
+    background-color: qlineargradient(
+        x1: 0,
+        y1: 0,
+        x2: 1,
+        y2: 1,
+        stop: 0 $card_background_muted,
+        stop: 1 $surface_background
+    );
+}
+
+QFrame[sidebar="true"],
+QWidget#HeaderPanel {
+    background-color: qlineargradient(
+        x1: 0,
+        y1: 0,
+        x2: 1,
+        y2: 1,
+        stop: 0 $surface_background,
+        stop: 1 $surface_background_raised
+    );
+    border: 1px solid $border;
+    border-radius: ${radius_lg}px;
+}
+
+QLabel {
+    background: transparent;
+}
+
+QLabel[eyebrow="true"] {
+    color: $accent_hover;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+QLabel[title="true"] {
+    font-size: 24px;
+    font-weight: 700;
+    color: $text_primary;
+}
+
+QLabel[subtitle="true"],
+QLabel[muted="true"] {
+    color: $text_secondary;
+    font-size: 13px;
+}
+
+QLabel[pill="true"] {
+    background-color: $accent_surface;
+    border: 1px solid $border;
+    border-radius: ${radius_sm}px;
+    color: $accent_hover;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 10px;
+}
+
+QPushButton {
+    background-color: $card_background_muted;
+    border: 1px solid $border;
+    border-radius: ${radius_sm}px;
+    color: $text_primary;
+    padding: 10px 16px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: $hover_background;
+    border-color: $accent_soft;
+    color: $text_primary;
+}
+
+QPushButton:pressed {
+    background-color: $pressed_background;
+}
+
+QPushButton:disabled {
+    background-color: $card_background_muted;
+    color: $text_disabled;
+    border-color: $border_subtle;
+}
+
+QPushButton[buttonRole="primary"] {
+    background-color: qlineargradient(
+        x1: 0,
+        y1: 0,
+        x2: 1,
+        y2: 0,
+        stop: 0 $accent,
+        stop: 1 $accent_hover
+    );
+    border-color: transparent;
+    color: #08111e;
+}
+
+QPushButton[buttonRole="primary"]:hover {
+    background-color: $accent_hover;
+}
+
+QPushButton[buttonRole="primary"]:pressed {
+    background-color: $accent_pressed;
+}
+
+QPushButton[buttonRole="danger"] {
+    background-color: rgba(212, 93, 93, 0.16);
+    border-color: rgba(212, 93, 93, 0.48);
+    color: #ffb6b6;
+}
+
+QPushButton[buttonRole="danger"]:hover {
+    background-color: rgba(224, 107, 107, 0.22);
+    border-color: $danger_hover;
+    color: $text_primary;
+}
+
+QPushButton[navButton="true"] {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: ${radius_md}px;
+    color: $text_secondary;
+    font-weight: 600;
+    padding: 12px 14px;
+    text-align: left;
+}
+
+QPushButton[navButton="true"]:hover {
+    background-color: rgba(120, 165, 255, 0.08);
+    border-color: $border;
+    color: $text_primary;
+}
+
+QPushButton[navButton="true"][navActive="true"] {
+    background-color: $accent_soft;
+    border-color: rgba(148, 184, 255, 0.25);
+    color: $text_primary;
+}
+
+QPushButton[navButton="true"][compact="true"] {
+    padding: 12px 8px;
+}
+
+QLineEdit,
+QPlainTextEdit,
+QTextEdit,
+QComboBox,
+QListWidget,
+QTableWidget,
+QProgressBar {
+    background-color: $input_background;
+    border: 1px solid $border;
+    border-radius: ${radius_md}px;
+    color: $text_primary;
+}
+
+QLineEdit,
+QComboBox {
+    min-height: 18px;
+    padding: 10px 12px;
+}
+
+QLineEdit:focus,
+QPlainTextEdit:focus,
+QTextEdit:focus,
+QComboBox:focus,
+QListWidget:focus,
+QTableWidget:focus {
+    background-color: $input_background_active;
+    border-color: $accent;
+}
+
+QLineEdit[search="true"] {
+    padding-left: 14px;
+}
+
+QPlainTextEdit,
+QTextEdit {
+    padding: 12px;
+}
+
+QProgressBar {
+    min-height: 20px;
+    background-color: $input_background;
+    text-align: center;
+}
+
+QProgressBar::chunk {
+    background-color: qlineargradient(
+        x1: 0,
+        y1: 0,
+        x2: 1,
+        y2: 0,
+        stop: 0 $accent,
+        stop: 1 $accent_hover
+    );
+    border-radius: ${radius_sm}px;
+}
+
+QComboBox::drop-down {
+    width: 28px;
+    border: none;
+    background: transparent;
+}
+
+QComboBox::down-arrow {
+    image: none;
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid $text_secondary;
+    margin-right: 10px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: $surface_background;
+    border: 1px solid $border;
+    border-radius: ${radius_md}px;
+    padding: 6px;
+    selection-background-color: $accent_soft;
+    selection-color: $text_primary;
+}
+
+QListWidget,
+QTableWidget {
+    outline: none;
+    padding: 6px;
+    alternate-background-color: rgba(255, 255, 255, 0.02);
+}
+
+QListWidget::item {
+    border-radius: ${radius_sm}px;
+    padding: 10px 12px;
+    margin: 2px 0;
+}
+
+QListWidget::item:hover {
+    background-color: rgba(120, 165, 255, 0.08);
+}
+
+QListWidget::item:selected {
+    background-color: $accent_soft;
+    color: $text_primary;
+}
+
+QHeaderView::section {
+    background-color: $card_background_muted;
+    color: $text_secondary;
+    border: none;
+    border-bottom: 1px solid $border;
+    padding: 12px 10px;
+    font-weight: 700;
+}
+
+QTableCornerButton::section {
+    background-color: $card_background_muted;
+    border: none;
+    border-bottom: 1px solid $border;
+}
+
+QTableWidget {
+    gridline-color: $border_subtle;
+}
+
+QTableWidget::item {
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+QTableWidget::item:selected {
+    background-color: $accent_soft;
+}
+
+QScrollArea,
+QScrollArea > QWidget > QWidget {
+    border: none;
+    background: transparent;
+}
+
+QScrollBar:vertical {
+    background: transparent;
+    width: 12px;
+    margin: 6px 0 6px 0;
+}
+
+QScrollBar::handle:vertical {
+    background: $border;
+    border-radius: 6px;
+    min-height: 28px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: $text_disabled;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical,
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical,
+QScrollBar:horizontal,
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal,
+QScrollBar::add-page:horizontal,
+QScrollBar::sub-page:horizontal {
+    background: transparent;
+    border: none;
+    width: 0;
+    height: 0;
+}
+
+QSplitter::handle {
+    background-color: $border_subtle;
+    width: 1px;
+    margin: 12px 4px;
+}
+
+QFrame[line="true"] {
+    background-color: $border_subtle;
+    min-height: 1px;
+    max-height: 1px;
+    border: none;
+}
+
+QMessageBox {
+    background-color: $surface_background;
+}
+
+QMessageBox QPushButton {
+    min-width: 88px;
+}
