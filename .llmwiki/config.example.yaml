@@ -1,0 +1,16 @@
+workspace_path: D:/path/to/llmwiki-studio/workspace
+
+# 当前生效配置已经迁移到 SQLite：
+# - .llmwiki/app.sqlite3
+# 这个示例文件只用于首次参考和手工记录切换备注，不建议提交真实密钥。
+
+#provider_type: ollama
+#base_url: http://127.0.0.1:11434
+#model: gemma4:e2b
+
+#provider_type: openai_compatible
+#base_url: https://api.minimaxi.com/v1
+#model: your_model_name
+#api_key: your_api_key_here
+
+output_language: zh-CN
